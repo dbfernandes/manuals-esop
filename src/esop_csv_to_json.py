@@ -1,8 +1,10 @@
 import csv
 import json
+from pathlib import Path
 
-INPUT_FILE = "manuals.csv"
-OUTPUT_FILE = "manuals.json"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+INPUT_FILE = PROJECT_ROOT / "manuals.csv"
+OUTPUT_FILE = PROJECT_ROOT / "manuals.json"
 
 IGNORED_FAMILIES = {"WO SPARE", "FORMULÁRIOS & DOC GERAL", "IQC", "TESTE"}
 

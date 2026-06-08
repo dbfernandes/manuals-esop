@@ -8,10 +8,11 @@ from pathlib import Path
 from urllib.parse import quote
 
 
-DEFAULT_INPUT_DIR = Path("manuals")
-DEFAULT_OUTPUT_DIR = Path("manuals_html")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_INPUT_DIR = PROJECT_ROOT / "manuals"
+DEFAULT_OUTPUT_DIR = PROJECT_ROOT / "manuals_html"
 DEFAULT_MODE = "pdfjs"
-PDFJS_DIR = Path("pdfjs")
+PDFJS_DIR = PROJECT_ROOT / "pdfjs"
 PDFJS_LIBRARY = "pdf.min.js"
 PDFJS_WORKER = "pdf.worker.min.js"
 
